@@ -18,5 +18,26 @@ def draw(x, y):
     t.goto(x, y)
     t.ondrag(draw)
 
+# Clear screen when 'c' is pressed
+def clr_scr():
+    """Clear the Screen."""
+    t.clear()
+
+# Hide turtle when 'h' is pressed
+def hide_tur():
+    """Hide the turtle."""
+    t.hideturtle()
+
+# Show turtle when 's' is pressed
+def show_tur():
+    """Show the turtle."""
+    t.showturtle()
+
 s.onscreenclick(draw)
+
+s.listen()
+s.onkey(clr_scr, 'c')
+s.onkey(hide_tur, 'h')
+s.onkey(show_tur, 's')
+
 s.mainloop()
